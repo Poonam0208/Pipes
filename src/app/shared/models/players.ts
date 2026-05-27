@@ -1,0 +1,10 @@
+
+
+
+export interface Ipyear{
+     name: string;
+    team: string;
+    odiRuns: number;
+    testRuns: number;
+    yearDebute: number;
+}
